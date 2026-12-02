@@ -45,9 +45,13 @@ spec:
           namespace: "navno"
         - application: {{frontendFailover}}
           namespace: "navno"
+        - application: navno-cms-archive-ingestion
+          namespace: "navno"
     outbound:
       rules:
         - application: {{frontendApp}}
+          namespace: "navno"
+        - application: navno-cms-archive-ingestion
           namespace: "navno"
   replicas:
     min: 1
